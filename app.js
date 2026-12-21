@@ -102,6 +102,7 @@
         dragged = false;
         card.setPointerCapture?.(event.pointerId);
         card.classList.add('is-dragging');
+        stackStage.classList.add('is-dragging');
         window.clearInterval(certificateTimer);
       });
       certsEl.addEventListener('dragstart', event => {
@@ -123,6 +124,7 @@
         dragStartY = null;
         dragPointerId = null;
         dragCard?.classList.remove('is-dragging');
+        stackStage.classList.remove('is-dragging');
         dragCard?.style.removeProperty('--cert-drag-x');
         dragCard?.style.removeProperty('--cert-drag-y');
         dragCard = null;
@@ -138,6 +140,7 @@
       certsEl.addEventListener('pointercancel', () => {
         if (!dragCard) return;
         dragCard.classList.remove('is-dragging');
+        stackStage.classList.remove('is-dragging');
         dragCard.style.removeProperty('--cert-drag-x');
         dragCard.style.removeProperty('--cert-drag-y');
         dragCard = null;
