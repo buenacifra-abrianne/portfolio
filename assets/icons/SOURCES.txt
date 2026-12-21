@@ -1,0 +1,6 @@
+﻿Devicons SVG icons used by this portfolio
+Source: https://devicons.io/
+Devicons is MIT-licensed: https://github.com/vorillaz/devicons/blob/main/LICENSE
+Individual product names and logos remain trademarks of their respective owners.
+Antigravity: https://github.com/devicons/devicon/tree/master/icons/antigravity
+

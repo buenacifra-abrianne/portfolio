@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#fdf6f9">
   <meta name="description" content="A portfolio for a BSIT student and aspiring web developer.">
   <title>Abrianne Buenacifra — Portfolio</title>
+  <link rel="icon" type="image/png" href="assets/id-favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -16,10 +17,10 @@
 <body>
   <header class="site-header">
     <nav class="nav-shell" aria-label="Main navigation">
-      <a class="brand" href="#home" aria-label="Go to home"><span class="brand-mark">AB<span></span></span><span data-name-short>Portfolio</span></a>
+      <a class="brand" href="#home" aria-label="Abrianne Buenacifra home"><img class="brand-logo" src="assets/logos/header-logo.png" alt=""></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation"><span></span><span></span></button>
       <div class="nav-links" id="nav-links">
-        <a class="nav-link active" href="#about">About</a><a class="nav-link" href="#work">Projects</a><a class="nav-link" href="#skills">Tech stack</a><a class="nav-link" href="#certifications">Certifications</a><a class="nav-link" href="#contact">Contact</a>
+        <a class="nav-link active" href="#about">About</a><a class="nav-link" href="#work">Projects</a><a class="nav-link" href="#skills">Tech Stack</a><a class="nav-link" href="#certifications">Certifications</a><a class="nav-link" href="#contact">Contact</a>
         <a class="button button-small button-dark cv-link" href="#contact" aria-disabled="true">Download CV <span aria-hidden="true">↗</span></a>
       </div>
     </nav>
@@ -31,8 +32,6 @@
         <h1 id="hero-title">Hello, I’m <span class="text-accent" data-name> [Your Name]</span>.<br><span class="hero-subtitle">I build thoughtful<br class="desktop-break"> digital experiences.</span></h1>
         <p class="hero-title-line" data-title>BSIT Student <span>·</span> Aspiring Web Developer <span>·</span> IT Professional</p>
         <p class="hero-description" data-intro>I'm a technology enthusiast learning to turn thoughtful ideas into useful, welcoming digital experiences. I enjoy exploring web development, building practical projects, and growing my skills one step at a time.</p>
-        <div class="availability"><span class="availability-pulse"></span> Currently exploring opportunities</div>
-        <div class="hero-actions"><a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↘</span></a><a class="button button-outline cv-link" href="#contact" aria-disabled="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v10m0 0 4-4m-4 4L6 8M3 14v3h14v-3"/></svg> Download CV</a></div>
         <div class="hero-socials" data-socials></div>
       </div>
       <div class="hero-visual" data-reveal>
@@ -40,21 +39,20 @@
         <div class="portrait-frame"><img data-profile-image src="assets/profile-placeholder.svg" alt="Profile photo placeholder"></div>
         <div class="floating-note note-top"><span class="note-icon">✳</span><span>Curious by nature<br><strong>Builder by choice</strong></span></div>
         <div class="floating-note note-bottom"><span class="note-code">&lt;/&gt;</span><span>Learning, building<br><strong>and improving</strong></span></div>
-        <div class="visual-caption"><span class="caption-line"></span><span>DESIGN-MINDED · DETAIL-DRIVEN</span></div>
       </div>
-      <a class="scroll-cue" href="#work"><span class="scroll-line"></span> Scroll to explore</a>
     </section>
     <section class="section work-section" id="work" aria-labelledby="work-title">
       <div class="section-wrap">
-        <div class="section-heading" data-reveal><div><p class="section-kicker">A FEW THINGS I’VE MADE</p><h2 id="work-title">Selected <span class="text-accent">work</span></h2></div><p class="section-intro">Small ideas, practical solutions, and experiments that help me learn by doing.</p></div>
+        <div class="section-heading" data-reveal><div><p class="section-kicker">A FEW THINGS I’VE MADE</p><h2 id="work-title">My <span class="text-accent">work</span></h2></div><p class="section-intro">Small ideas, practical solutions, and experiments that help me learn by doing.</p></div>
         <div class="featured-grid" data-featured-projects></div>
-        <div class="center-action"><a class="button button-outline" href="projects.html">Explore all projects <span aria-hidden="true">↗</span></a></div>
+        
       </div>
     </section>
     <section class="section skills-section" id="skills" aria-labelledby="skills-title">
       <div class="section-wrap">
         <div class="section-heading" data-reveal><div><p class="section-kicker">TOOLS OF THE TRADE</p><h2 id="skills-title">A growing <span class="text-accent">toolkit</span></h2></div><p class="section-intro">Technologies I’m studying and using to bring ideas to life. Always room for one more.</p></div>
         <div class="skills-grid" data-skills></div>
+
       </div>
     </section>
     <section class="section cert-section" id="certifications" aria-labelledby="cert-title">
@@ -68,6 +66,7 @@
       <div class="section-wrap contact-inner" data-reveal><p class="section-kicker">HAVE A PROJECT OR OPPORTUNITY?</p><h2 id="contact-title">Let’s make something<br><span class="text-accent">meaningful.</span></h2><p class="contact-copy">I’d love to hear about what you’re working on, connect with fellow builders, or explore a new opportunity.</p><div class="contact-actions" data-contact></div><div class="contact-socials" data-socials></div></div>
     </section>
   </main>
-  <footer class="site-footer"><div class="section-wrap footer-inner"><a class="brand" href="#home"><span class="brand-mark">AB<span></span></span><span data-name-short>Portfolio</span></a><p>Abrianne Buenacifra · <span data-year></span></p><a href="#home" class="back-top">Back to top ↑</a></div></footer>
+  <footer class="site-footer"><div class="section-wrap footer-inner"><a class="brand" href="#home"><span data-name-short>Portfolio</span></a><p>Abrianne Buenacifra · <span data-year></span></p><a href="#home" class="back-top">Back to top ↑</a></div></footer>
 </body>
 </html>
+
