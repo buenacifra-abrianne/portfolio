@@ -38,13 +38,14 @@ window.PORTFOLIO = {
   }
 ],
   skills: [
-    { category: "Front-End Development", icon: "?", technologies: ["JavaScript", "HTML5 / CSS3"] },
+    { category: "Front-End Development", icon: "?", technologies: ["JavaScript", "HTML5 / CSS3", "Vite"] },
     { category: "Back-End & APIs", icon: "?", technologies: ["Python", "RESTful APIs", "Java", "PHP"] },
     { category: "Database & Cloud", icon: "?", technologies: ["MySQL", "AWS", "Vercel", "Supabase"] },
     { category: "Development Tools", icon: "?", technologies: ["Git & Github", "VS Code", "Postman", "Notion", "Eclipse IDE", "XAMPP", "Antigravity IDE"] }
   ],
   technologyIcons: {
     "JavaScript": "assets/icons/javascript.svg",
+    "Vite": "assets/icons/vite.svg",
     "HTML5 / CSS3": ["assets/icons/html.svg", "assets/icons/css.svg"],
     "Tailwind CSS": "assets/icons/tailwind.svg",
     "DaisyUI": "assets/icons/daisyui.svg",
